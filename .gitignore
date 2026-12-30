@@ -1,0 +1,14 @@
+# tooling / caches
+.taste-skill/
+.netlify/
+
+# screenshots / evidence
+shots/
+
+# dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log

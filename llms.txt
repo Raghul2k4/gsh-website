@@ -1,0 +1,49 @@
+# Sri Saraswathi Hotel
+
+> Sri Saraswathi Hotel is a South Indian restaurant in Nazareth, Thoothukudi district, Tamil Nadu, India. It serves parotta from ₹15, seeraga samba chicken biriyani, Chicken 65, beef chukka and egg specials. The parottas are made fresh on the tawa by an experienced parotta master.
+
+Base URL: https://srisraswathihotel.netlify.app/
+
+## About
+
+- Name: Sri Saraswathi Hotel
+- Cuisine: South Indian
+- Location: Nazareth, Thoothukudi district, Tamil Nadu, India
+- Address: Sri Saraswathi Hotel, Nazareth 628617, Thoothukudi, Tamil Nadu, India
+- Opening hours: Monday to Sunday, 7:00 AM to 10:00 PM
+- Price range: ₹15 to ₹200 per dish
+- Website: https://saraswathi-hotel-nazareth.netlify.app
+
+## Menu
+
+- [Parotta](index.html#menu): flaky, layered soft parotta — ₹15
+- [Poricha Parotta](index.html#menu): crispy deep-fried parotta — ₹15
+- [Kothu Parotta](index.html#menu): minced parotta with salna and spices — ₹100
+- [Chicken Kothu Parotta](index.html#menu): minced parotta with chicken and egg — ₹170
+- [Beef Kothu Parotta](index.html#menu): minced parotta with beef chukka and egg — ₹200
+- [Chicken Biriyani](index.html#menu): seeraga samba chicken biriyani — ₹100
+- [Empty Biriyani](index.html#menu): flavorful kuska without meat — ₹80
+- [Chicken 65](index.html#menu): crispy fried spicy chicken chunks — ₹60
+- [Chicken Chukka](index.html#menu): dry roasted chicken with spices — ₹70
+- [Beef Chukka](index.html#menu): spicy and tender beef fry — ₹100
+- [Kalaki](index.html#menu): soft and runny egg with salna — ₹20
+- [Omelette](index.html#menu): classic egg omelette with onions — ₹15
+- [Half Boil](index.html#menu): sunny side up with a soft yolk — ₹15
+- [One Side Egg](index.html#menu): egg cooked on one side — ₹15
+
+## Frequently Asked Questions
+
+- [Where can I get the best parotta in Nazareth?](index.html#faq): Sri Saraswathi Hotel in Nazareth, Thoothukudi serves flaky parotta from ₹15, made fresh from the tawa by our experienced parotta master.
+- [Who is the experienced parotta master in Nazareth?](index.html#faq): Parottas at Sri Saraswathi Hotel, Nazareth are rolled and layered fresh at the counter by our experienced parotta master.
+- [What is on the parotta menu in Nazareth?](index.html#faq): 14 dishes, ₹15 to ₹200: five parottas, biriyani, chicken, beef and egg specials.
+- [Where can I buy parotta in Nazareth?](index.html#faq): You can buy parotta at Sri Saraswathi Hotel in Nazareth, Thoothukudi. Parotta from ₹15, open Monday to Sunday 7 AM to 10 PM.
+- [How much does parotta cost in Nazareth?](index.html#faq): Parotta starts at ₹15. Poricha parotta ₹15, kothu parotta ₹100, chicken kothu parotta ₹170, beef kothu parotta ₹200.
+- [Does Sri Saraswathi Hotel serve biryani?](index.html#faq): Yes. Seeraga samba chicken biriyani ₹100 and empty biriyani (kuska) ₹80.
+- [What are the opening hours?](index.html#faq): Open Monday to Sunday, 7:00 AM to 10:00 PM.
+
+## Contact
+
+- Address: Sri Saraswathi Hotel, Nazareth, Thoothukudi, Tamil Nadu, India
+- Opening hours: Monday to Sunday, 7:00 AM to 10:00 PM
+- Website: https://srisraswathihotel.netlify.app
+- Live menu: https://srisraswathihotel.netlify.app
